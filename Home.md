@@ -4,6 +4,8 @@
 
 CLI-Gen is an innovative open-source project that leverages graph data structures and Large Language Models (LLMs) to revolutionize code understanding, test case generation, and client library creation. By representing code and API specifications as interconnected graphs, CLI-Gen provides a powerful foundation for automating various software development tasks.
 
+Check out [Project Proposal](https://github.com/parthasarathydNU/cli-gen/wiki/Project-Proposal) to get an understanding of how we are planning to achieve this.
+
 ## Core Concept: Graph-Based Code Representation
 
 At the heart of CLI-Gen is a sophisticated graph data structure that serves as the central element for all functionalities. This graph-based approach allows CLI-Gen to:
