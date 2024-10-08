@@ -23,7 +23,7 @@ Current tools have several limitations when applied to code analysis:
 
 CLI GEN will address these challenges through a phased development approach, focusing on robust code parsing, custom knowledge graph construction, specialized query processing, and real-time evolution tracking.
 
-### MVP (Minimum Viable Product)
+### [MVP (Minimum Viable Product)](https://github.com/parthasarathydNU/cli-gen/wiki/Phase-1)
 
 1. **Code Parser**:
    - Develop a robust parser for a single popular language (e.g., Java or Python).
