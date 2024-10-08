@@ -6,6 +6,7 @@ Develop a basic working prototype of CLI GEN that demonstrates its core capabili
 1. **Code Parser**
    - Develop a robust parser for Python (chosen for its popularity and relatively straightforward syntax)
    - Implement Abstract Syntax Tree (AST) extraction
+   - Check out [jsCodeExplorer](https://github.com/parthasarathydNU/cli-gen/tree/main/jsCodeExplorer) to see this in action
 
 2. **Basic Knowledge Graph Generator**
    - Create a simple graph structure to represent code entities and relationships
